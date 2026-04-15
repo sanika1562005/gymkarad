@@ -1,0 +1,5 @@
+{
+  "redhat.telemetry.enabled": true,
+  "jdk.jdkhome": "c:\\Users\\patil\\OneDrive\\Desktop\\New folder\\oracleJdk-25",
+  "jdk.telemetry.enabled": true
+}
